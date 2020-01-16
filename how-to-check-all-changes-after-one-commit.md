@@ -3,11 +3,11 @@
 
 #### 1:Enter a branch which you commit or the master which you has merged from the branch
 #### 2:Select one file that you changed in the commit 
-#### 3:Click Right Mouse-> Git -> Show History -> Show All Effected Files -> Double Click
+#### 3:Right-click the mouse -> Git -> Show History -> Show All Effected Files -> Double Click
 
 #### 1:Git 
 
-![check one modified file and click right mouse](https://github.com/wangxiaoyang-fe/blog/blob/master/1.png?raw=true)
+![Check one modified file and Right-click the mouse](https://github.com/wangxiaoyang-fe/blog/blob/master/first.png)
 
 #### 2:Show History
 ![click show history](https://github.com/wangxiaoyang-fe/blog/blob/master/2.png)
