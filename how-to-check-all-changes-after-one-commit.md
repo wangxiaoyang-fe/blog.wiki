@@ -1,8 +1,8 @@
 
-### ****Use tools：webstrom****
+### ****Use Tools：Webstrom****
 
-#### 1:enter a branch which you commit or the master which you has merged from the branch
-#### 2:select one file that you changed in the commit 
+#### 1:Enter a branch which you commit or the master which you has merged from the branch
+#### 2:Select one file that you changed in the commit 
 #### 3:Click Right Mouse-> Git -> Show History -> Show All Effected Files -> Double Click
 
 #### 1:Git 
@@ -16,5 +16,5 @@
 ![Show all effected files](https://github.com/wangxiaoyang-fe/blog/blob/master/3.png)
 
 
-#### 4:the green part is which changed 
+#### 4:The green part is which changed 
 ![the green part is which changed](https://github.com/wangxiaoyang-fe/blog/blob/master/4.png)
