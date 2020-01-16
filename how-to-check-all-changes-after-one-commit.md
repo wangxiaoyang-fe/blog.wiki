@@ -12,7 +12,7 @@
 #### 2:Show History
 ![click show history](https://github.com/wangxiaoyang-fe/blog/blob/master/2.png)
 
-#### 3:Show all effected files （选择所有有改动的文件）
+#### 3:Show all effected files
 ![Show all effected files](https://github.com/wangxiaoyang-fe/blog/blob/master/3.png)
 
 
